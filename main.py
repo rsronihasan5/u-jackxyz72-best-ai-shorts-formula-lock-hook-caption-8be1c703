@@ -10,6 +10,18 @@ and the exact tool chain - applied beat by beat to the example Short
 "I Let My AI Farm a Testnet While I Slept" (06:00 alarm, wallet that
 moved overnight, 02:00 / 03:30 / 05:00 beats, the one thing that went
 wrong, the balance now, and the question tomorrow's Short answers).
+
+Lock by lock, as the entry text encodes them:
+  Hook: 0-2s alarm close-up + on-screen line + first spoken line, with
+    the balance hidden as the open loop ("Loop: $ hidden").
+  Captions: word-by-word, white, yellow on $ amounts and times (the
+    numbers are what the eye hunts), placed low ("low").
+  Retention: one line per beat (02:00 / 03:30 / 05:00), the failure
+    re-hooks at 24s, the balance is revealed at 28s of a 30s Short
+    ("28s/30") and the Short closes on "Tomorrow?", the question the
+    next Short answers - the loop carries into the series.
+  Tool chain: ChatGPT script, ElevenLabs voice, CapCut captions and
+    cut, 1080p30, a cut every 1.5s - rerunnable tomorrow.
 """
 
 import os
